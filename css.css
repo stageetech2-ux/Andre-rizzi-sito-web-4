@@ -1,0 +1,26 @@
+.luce {
+    width: 20px;
+    height: 20px;
+    background: #4c00ff58;
+    border-radius: 50%;
+    box-shadow: 0 0 5px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+    animation: lampeggia 2s infinite;
+}
+
+@keyframes lampeggia {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
